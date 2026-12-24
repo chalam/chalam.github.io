@@ -4,7 +4,7 @@ description: The same five programs, from 1955 machine code to a prompt. Most of
 ---
 How many lines does it take to write a program, and how has that changed since the 1950s? The question is Boris Cherny's. He ran [the original experiment](https://github.com/bcherny/universe-of-programs-over-time), with 100 programs, and wrote [an essay](https://borischerny.com/ai/2026/12/21/software-singularity.html) about what it means.
 
-This post builds on his idea. I asked Claude, an AI, to write the same five programs over and over: in IBM 704 machine code, in 16 more language versions up to Java 17, and finally as plain prompts to itself.
+This post builds on his idea. I asked Claude to write the same five programs over and over: in IBM 704 machine code, in 16 more language versions up to Java 17, and finally as plain prompts to itself.
 
 The five run from "hello" to a small text editor, with a prime sieve, a sort and a payroll report in between. Every version had to run and pass the same tests.
 

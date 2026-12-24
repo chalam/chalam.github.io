@@ -2,7 +2,9 @@
 title: The biggest cut in code came first
 description: The same five programs, from 1955 machine code to a prompt. Most of the saving happened by 1958.
 ---
-How many lines does it take to write a program, and how has that changed since the 1950s? I asked Claude, an AI, to find out by writing the same five programs over and over: in IBM 704 machine code, in 16 more language versions up to Java 17, and finally as plain prompts to itself.
+How many lines does it take to write a program, and how has that changed since the 1950s? The question is Boris Cherny's. He ran [the original experiment](https://github.com/bcherny/universe-of-programs-over-time), with 100 programs, and wrote [an essay](https://borischerny.com/ai/2026/12/21/software-singularity.html) about what it means.
+
+This post builds on his idea. I asked Claude, an AI, to write the same five programs over and over: in IBM 704 machine code, in 16 more language versions up to Java 17, and finally as plain prompts to itself.
 
 The five run from "hello" to a small text editor, with a prime sieve, a sort and a payroll report in between. Every version had to run and pass the same tests.
 
@@ -41,8 +43,8 @@ So the part you write got shorter. The part you have to check didn't.
 - **One AI wrote all of them.** Another author's numbers would differ.
 - **Lines aren't effort.** Nobody measured the time spent writing, debugging or testing.
 
-Boris Cherny's [larger experiment](https://github.com/bcherny/universe-of-programs-over-time), with 100 programs, found nearly the same shape. Its prompts came out even shorter, because they were deliberately trimmed.
+Cherny's larger experiment found nearly the same shape. Its prompts came out even shorter, because they were deliberately trimmed.
 
 Every program, test and objection is [on GitHub](https://github.com/chalam/universe-of-programs-over-time).
 
-<p class="note">Claude wrote the programs and prompts, ran the tests and helped draft this post.</p>
+<p class="note">The original idea is <a href="https://github.com/bcherny/universe-of-programs-over-time">Boris Cherny's</a>. He isn't involved in this project and hasn't endorsed it. Claude wrote the programs and prompts, ran the tests and helped draft this post.</p>

@@ -1,0 +1,12 @@
+title: chalam
+description: Notes on software, with the evidence attached
+url: https://chalam.github.io
+author: chalam
+permalink: /:title/
+timezone: UTC
+markdown: kramdown
+plugins: [jekyll-feed, jekyll-sitemap]
+exclude: [README.md, LICENSE]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}

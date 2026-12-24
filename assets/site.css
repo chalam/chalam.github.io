@@ -13,8 +13,9 @@ p,ul{margin:0 0 20px}li{margin-bottom:10px}
 .intro{font-size:21px;margin-bottom:34px}.date,.note{color:var(--mute);font:16px/1.5 "IBM Plex Sans",Arial,sans-serif}.date{margin-bottom:34px}.note{border-top:1px solid var(--line);padding-top:18px;margin-top:44px}
 .posts{list-style:none;margin:0;padding:0}.posts li{margin:0}.posts li:nth-child(odd){background:var(--band)}
 .posts a{display:block;padding:24px 22px;color:var(--ink);text-decoration:none}.posts a:hover strong{text-decoration:underline}
-.posts time,.posts span{display:block;color:var(--mute);font:16px/1.5 "IBM Plex Sans",Arial,sans-serif}.posts strong{display:block;font-size:26px;line-height:1.2;margin:4px 0 6px}
+.posts span{display:block;color:var(--mute);font:16px/1.5 "IBM Plex Sans",Arial,sans-serif}.posts strong{display:block;font-size:26px;line-height:1.2;margin:4px 0 6px}
 figure{margin:34px 0;font:16px/1.35 "IBM Plex Sans",Arial,sans-serif}figure b{display:block;font-size:19px;margin-bottom:12px}figcaption{color:var(--mute);margin-top:12px}
 .row{display:grid;grid-template-columns:11.5em minmax(0,1fr);align-items:center;gap:14px;padding:5px 10px}.row:nth-child(even){background:var(--band)}
 .row div{display:flex;align-items:center;gap:8px;font-weight:600}.row i{height:20px;background:var(--blue);border-radius:0 3px 3px 0;flex:none;width:calc((100% - 3em)*var(--v)/161)}.row.me i{background:var(--me)}
+.topic{color:var(--ink);font-weight:600;margin-left:12px}
 @media(max-width:520px){body{font-size:17px}.row{grid-template-columns:1fr;gap:2px}.posts a{padding-inline:16px}}

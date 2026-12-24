@@ -3,5 +3,5 @@ layout: default
 ---
 <p class="intro">{{ site.description | escape }}.</p>
 <ol class="posts">{% for post in site.posts %}
-<li><a href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time><strong>{{ post.title | escape }}</strong><span>{{ post.description | escape }}</span></a></li>{% endfor %}
+<li><a href="{{ post.url | relative_url }}"><span class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>{% if post.topic %} <b class="topic">{{ post.topic | escape }}</b>{% endif %}</span><strong>{{ post.title | escape }}</strong><span>{{ post.description | escape }}</span></a></li>{% endfor %}
 </ol>

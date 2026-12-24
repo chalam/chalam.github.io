@@ -1,6 +1,7 @@
 ---
 title: The biggest cut in code came first
 description: The same five programs, from 1955 machine code to a prompt. Most of the saving happened by 1958.
+topic: Software
 ---
 How many lines does it take to write a program, and how has that changed since the 1950s? The question is Boris Cherny's. He ran [the original experiment](https://github.com/bcherny/universe-of-programs-over-time), with 100 programs, and wrote [an essay](https://borischerny.com/ai/2026/12/21/software-singularity.html) about what it means.
 

@@ -5,6 +5,21 @@ permalink: /about/
 ---
 # About
 
-This is chalam's blog. It covers AI, finance, software and how things work, and it tries to show the evidence behind each claim, including the times an idea turns out to be wrong.
+I'm chalam. I build AI agents, tools and experiments, and I write here about AI, finance, software and how things work. I try to show the evidence behind each claim, including the times an idea turns out to be wrong.
+
+## What I'm building and exploring
+
+- **AI agents:** language models that use tools, with LangGraph and MCP.
+- **AI you can trust:** tests, guardrails and ways to verify what a system does.
+- **Data systems:** distributed systems and cloud data platforms.
+- **Tools for developers:** anything that makes engineers and analysts faster.
+
+I'm most interested in taking new AI research into real use, where reliability, security and regulation matter.
+
+## How I work
+
+Start from the outcome, not the technology. Understand how a thing works before trusting it. Design the controls in, don't bolt them on. Ship, measure, repeat.
+
+## Who does what
 
 Some of the experiments here are carried out by Claude. Each post says which parts it did.

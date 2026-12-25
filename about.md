@@ -30,3 +30,5 @@ Start from the outcome, not the technology. Understand how a thing works before 
 ## Who does what
 
 Some of the experiments here are carried out by Claude. Each post says which parts it did.
+
+My code is on [GitHub](https://github.com/chalam).

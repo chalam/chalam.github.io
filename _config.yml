@@ -5,7 +5,7 @@ author: chalam
 permalink: /:title/
 timezone: UTC
 markdown: kramdown
-plugins: [jekyll-feed, jekyll-sitemap]
+plugins: [jekyll-sitemap]
 exclude: [README.md, LICENSE]
 defaults:
   - scope: {path: "", type: posts}
